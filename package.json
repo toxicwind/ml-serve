@@ -1,0 +1,32 @@
+{
+  "name": "ml-serve",
+  "version": "0.1.0",
+  "description": "Resident ML inference daemon for wallpaper pipeline (segmentation + tag resolution)",
+  "main": "server.ts",
+  "bin": {
+    "ml-serve": "./server.ts"
+  },
+  "scripts": {
+    "dev": "bun --hot run server.ts",
+    "test": "bun test",
+    "typecheck": "tsgo --noEmit -p tsconfig.json",
+    "lint": "biome check .",
+    "fmt": "biome format . --write",
+    "build": "bun build server.ts --outdir ./dist"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "bun-types": "latest",
+    "typescript": "^5.0.0",
+    "@biomejs/biome": "^1.5.0"
+  },
+  "dependencies": {
+    "@xenova/transformers": "^2.14.0",
+    "onnxruntime-node": "^1.17.0",
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "md5-file": "^5.0.0"
+  },
+  "type": "module",
+  "private": true
+}
