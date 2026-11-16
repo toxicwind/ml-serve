@@ -2,8 +2,8 @@
 
 <div align="right">
 
-[![License: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/estate#license)
-[![estate](https://img.shields.io/badge/estate-monorepo-blue?style=for-the-badge)](https://github.com/toxicwind/estate)
+[![License: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/Pens#license)
+[![Pens](https://img.shields.io/badge/Pens-monorepo-blue?style=for-the-badge)](https://github.com/toxicwind/Pens)
 
 </div>
 
@@ -99,7 +99,7 @@ contract.
 
 ## License & security
 
-MIT — see [LICENSE](https://github.com/toxicwind/estate#license).
+MIT — see [LICENSE](https://github.com/toxicwind/Pens#license).
 
 - e621 lookups are rate-limited and keyless; keep the descriptive
   User-Agent so the pool doesn't get throttled.

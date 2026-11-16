@@ -2,8 +2,8 @@
 
 <div align="right">
 
-[![License: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/estate-scripts-projects#license)
-[![estate-scripts-projects](https://img.shields.io/badge/estate-scripts--projects-monorepo-blue?style=for-the-badge)](https://github.com/toxicwind/estate-scripts-projects)
+[![License: MIT](https://img.shields.io/badge/license-MIT%20%2B%20upstream-blue?style=for-the-badge)](https://github.com/toxicwind/Pens-scripts-projects#license)
+[![Pens-scripts-projects](https://img.shields.io/badge/Pens-scripts--projects-monorepo-blue?style=for-the-badge)](https://github.com/toxicwind/Pens-scripts-projects)
 
 </div>
 
@@ -70,7 +70,7 @@ one-to-one; if the daemon gains an endpoint, add the method here.
 
 ## License & security
 
-MIT — see [LICENSE](https://github.com/toxicwind/estate-scripts-projects#license).
+MIT — see [LICENSE](https://github.com/toxicwind/Pens-scripts-projects#license).
 
 Client-side only: no credentials, no secrets. Point it at a daemon you
 trust — it sends absolute file paths.
